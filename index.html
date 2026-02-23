@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultoria de Marketing para Pequenas Empresas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .wrapper {
+            display: flex;
+            max-width: 1100px;
+            width: 90%;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin: 40px 0;
+        }
+
+        /* Lado Esquerdo - Texto e Proposta de Valor */
+        .info-section {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+            padding: 60px 50px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .info-section h1 {
+            font-size: 38px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .info-section h1 span {
+            color: #00d2ff; /* Destaque em azul claro */
+        }
+
+        .info-section p {
+            font-size: 16px;
+            font-weight: 300;
+            margin-bottom: 30px;
+            color: #d1d8e0;
+        }
+
+        .benefits {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits li {
+            font-size: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .benefits li::before {
+            content: '✓';
+            color: #00d2ff;
+            font-weight: bold;
+            font-size: 18px;
+            margin-right: 12px;
+            background: rgba(0, 210, 255, 0.1);
+            padding: 2px 8px;
+            border-radius: 50%;
+        }
+
+        /* Lado Direito - Formulário */
+        .form-section {
+            padding: 60px 50px;
+            flex: 1;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .form-section h2 {
+            font-size: 24px;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+
+        .form-section p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #444;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus {
+            border-color: #00d2ff;
+            box-shadow: 0 0 0 3px rgba(0, 210, 255, 0.1);
+            outline: none;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #0f2027;
+            color: #ffffff;
+            border: none;
+            padding: 18px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background: #1a3642;
+            transform: translateY(-2px);
+        }
+
+        /* Responsividade para Celulares */
+        @media (max-width: 768px) {
+            .wrapper {
+                flex-direction: column;
+            }
+            .info-section, .form-section {
+                padding: 40px 30px;
+            }
+            .info-section h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="info-section">
+            <h1>Marketing que funciona para o <span>seu tamanho.</span></h1>
+            <p>Sem jargões complicados ou orçamentos milionários. Ajudamos donos de pequenas empresas a atrair mais clientes com estratégias reais e aplicáveis no dia a dia.</p>
+            
+            <ul class="benefits">
+                <li>Análise do seu momento atual</li>
+                <li>Estratégias focadas em vendas rápidas</li>
+                <li>Presença digital sem dor de cabeça</li>
+                <li>Acompanhamento lado a lado</li>
+            </ul>
+        </div>
+
+        <div class="form-section">
+            <h2>Vamos conversar?</h2>
+            <p>Preencha os dados abaixo e entraremos em contato para uma avaliação inicial gratuita do seu negócio.</p>
+
+            <form action="https://formspree.io/f/mjgeprdq" method="POST">
+                <div class="form-group">
+                    <label for="nome">Seu Nome / Nome da Empresa</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: João da Padaria" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail Profissional</label>
+                    <input type="email" id="email" name="email" placeholder="contato@suaempresa.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="whatsapp">WhatsApp (Opcional)</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000">
+                </div>
+
+                <button type="submit" class="submit-btn">Solicitar Avaliação Gratuita</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
